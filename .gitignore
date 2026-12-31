@@ -3,3 +3,8 @@
 .dolt/
 *.db
 .beads-credential-key
+
+# Machine-local Beads backup configuration, state, and gate lock
+/.beads/dolt-backup.json
+/.beads/dolt-backup-state.json
+/.beads.gate.lock
