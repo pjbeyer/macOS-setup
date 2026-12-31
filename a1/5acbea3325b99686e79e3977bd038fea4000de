@@ -1,0 +1,19 @@
+.gitignore
+  s_01a9184ed49de6::t_72b81cf4f2cd2a 6-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.6",
+  "base_commit_sha": "a15acbea3325b99686e79e3977bd038fea4000de",
+  "prompts": {},
+  "sessions": {
+    "s_01a9184ed49de6": {
+      "agent_id": {
+        "tool": "hermes",
+        "id": "local-2fe1a9c0a2df385809e93f171f3646de28868a1b2c7bb615a5ac607f5ec6377e",
+        "model": "smart-router"
+      },
+      "human_author": "Phil Beyer <6152278+pjbeyer@users.noreply.github.com>"
+    }
+  }
+}
